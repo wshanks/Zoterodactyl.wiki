@@ -14,3 +14,4 @@
 5. Fix some minor bugs
   1. Allow focusing Zotero to focus the correct element the first time after start up (right now, it doesn't because it takes some time for Zotero to load and after loading Zotero focuses its search box, so even if Zoterodactyl sets the focus correctly it gets undone. To fix this, a way to tell when Zotero finishes loading needs to be found).
   2. Allow creating a new tag entry textbox to work on the first time after startup (right now, Firefox complains about some element not being defined when the tags pane is first focused).
+6. Generate a README for GitHub from the Pentadactyl documentation for Zoterodactyl.
