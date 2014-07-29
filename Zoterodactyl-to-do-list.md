@@ -2,7 +2,7 @@
   1. Allow add tags command to take a list of tags to add immediately
   2. Allow quickcopy to specify different export formats
 2. Consolidate some commands
-  1. The various save item commands should be combined into one save item command with different options regarding attachments.
+  1. ~~The various save item commands should be combined into one save item command with different options regarding attachments.~~
   2. ~~While doing this, it is probably worth combining zotero_keys.js and zutilo_keys.js into one file and activating the Zutilo-only features only when Zutilo is enabled.~~
 3. Make key mappings optional with different levels of likely use
   * Perhaps just three levels of mappings
