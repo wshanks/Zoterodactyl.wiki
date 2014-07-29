@@ -17,7 +17,7 @@
   2. Allow creating a new tag entry textbox to work on the first time after startup (right now, Firefox complains about some element not being defined when the tags pane is first focused).
 6. ~~Generate a README for GitHub from the Pentadactyl documentation for Zoterodactyl.~~
 
-Tentative priorities:
+Tentative priorities (in order of importance with some easy less important things jumping ahead of harder more important things):
 * 1 (get options working but not 1.i or 1.ii)
 * 2.i
 * 4.i
