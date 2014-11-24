@@ -4,7 +4,7 @@
 2. Consolidate some commands
   1. [x] The various save item commands should be combined into one save item command with different options regarding attachments.
   2. [x] While doing this, it is probably worth combining zotero_keys.js and zutilo_keys.js into one file and activating the Zutilo-only features only when Zutilo is enabled.
-3. [x] Make key mappings optional with different levels of likely use
+3. [ ] Make key mappings optional with different levels of likely use
   * Perhaps just three levels of mappings
   * Level 0 would be no mappings
   * Level 1 would be core functions like focusing and closing Zotero
